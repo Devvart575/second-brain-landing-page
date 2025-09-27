@@ -32,7 +32,7 @@ export function Hero() {
             </Button>
           </div>
         </div>
-        <div className="relative h-64 w-full rounded-lg shadow-2xl lg:h-auto lg:min-h-[400px]">
+        <div className="relative h-64 w-full rounded-lg shadow-2xl lg:h-auto lg:min-h-[400px] overflow-hidden transition-transform duration-300 hover:scale-105">
           {heroImage && (
             <Image
               src={heroImage.imageUrl}
