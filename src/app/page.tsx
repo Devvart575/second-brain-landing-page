@@ -6,6 +6,7 @@ import { Testimonials } from "@/components/landing/testimonials";
 import { Cta } from "@/components/landing/cta";
 import { Footer } from "@/components/landing/footer";
 import { SmartTaggingDemo } from "@/components/landing/smart-tagging-demo";
+import { Faq } from "@/components/landing/faq";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <Features />
         <HowItWorks />
         <SmartTaggingDemo />
+        <Faq />
         <Testimonials />
         <Cta />
       </main>

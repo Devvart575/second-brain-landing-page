@@ -32,13 +32,13 @@ export function Hero() {
             </Button>
           </div>
         </div>
-        <div className="relative h-64 w-full rounded-lg shadow-2xl lg:h-auto lg:min-h-[400px] overflow-hidden transition-transform duration-300 hover:scale-105">
+        <div className="relative h-64 w-full rounded-lg shadow-2xl lg:h-auto lg:min-h-[400px] overflow-hidden">
           {heroImage && (
             <Image
               src={heroImage.imageUrl}
               alt={heroImage.description}
               fill
-              className="object-cover"
+              className="object-cover rounded-lg transition-transform duration-300 hover:scale-105"
               data-ai-hint={heroImage.imageHint}
               priority
             />

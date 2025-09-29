@@ -9,6 +9,7 @@ import { cn } from '@/lib/utils';
 const navLinks = [
   { href: '#features', label: 'Features' },
   { href: '#how-it-works', label: 'How It Works' },
+  { href: '#faq', label: 'FAQ' },
   { href: '#testimonials', label: 'Testimonials' },
 ];
 
